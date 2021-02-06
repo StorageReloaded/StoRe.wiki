@@ -3,7 +3,7 @@ It's madatory to provide the following http headers **in every request** (unless
 * ``Content-Type: application/json``
 * ``Accept: application/json``
 
-You most likely need to include the ``X-StoRe-Session`` header for restricted content.
+You most likely need to include the ``X-StoRe-Session: abcd1234`` header for restricted content.
 
 The server responses with the status code 400 (Bad Request)
 when the client sends unparsable data e.g. an invalid json body.
