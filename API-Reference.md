@@ -33,7 +33,6 @@ The session id always contains 8 alphanumeric characters (a-z + 0-9).
 
 #### 403 Login Failed
 Your username or password was incorrect.
-No response body is provided.
 
 ## Items
 ```json
