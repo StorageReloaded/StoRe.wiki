@@ -1,4 +1,4 @@
-## General
+# General
 It's madatory to provide the following http headers **in every request** (unless stated otherwise):
 * ``Content-Type: application/json``
 * ``Accept: application/json``
@@ -11,9 +11,9 @@ the server responds the this with an 401 (Forbidden) status code (unless stated 
 The server responses with the status code 400 (Bad Request)
 when the client sends unparsable data e.g. an invalid json body.
 
-## GET /api/auth
+# GET /api/auth
 > Create a new session
-### Request
+## Request
 ```json
 {
 	"username": "foo",
@@ -21,8 +21,8 @@ when the client sends unparsable data e.g. an invalid json body.
 }
 ```
 
-### Response
-#### 200 Success
+## Response
+### 200 Success
 Your login request was successful.
 The session id always contains 8 alphanumeric characters (a-z + 0-9).
 ```json
@@ -31,18 +31,18 @@ The session id always contains 8 alphanumeric characters (a-z + 0-9).
 }
 ```
 
-#### 403 Login Failed
+### 403 Login Failed
 Your username or password was incorrect.
 
-## DELETE /api/auth
+# DELETE /api/auth
 > Delete a session (logging out)
 The server takes the session provided by the client in the ``X-StoRe-Session`` http header and destroy it.
 
-### Response
-#### 200 Success
+## Response
+### 200 Success
 Your now logged out.
 
-## Items
+# Items
 ```json
 {
     "id": 36543547,
@@ -73,7 +73,7 @@ Your now logged out.
 }
 ```
 
-## Tags 
+# Tags 
 ```json
 [
     {"id": 1, "name": "test-tag", "color": 345156, "icon": 24 /* optional*/ }
