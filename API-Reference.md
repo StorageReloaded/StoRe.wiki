@@ -34,6 +34,14 @@ The session id always contains 8 alphanumeric characters (a-z + 0-9).
 #### 403 Login Failed
 Your username or password was incorrect.
 
+## DELETE /api/auth
+> Delete a session (logging out)
+The server takes the session provided by the client in the ``X-StoRe-Session`` http header and destroy it.
+
+### Response
+#### 200 Success
+Your now logged out.
+
 ## Items
 ```json
 {
