@@ -28,7 +28,7 @@ The session id always contains 8 alphanumeric characters (a-z + 0-9).
 }
 ```
 
-#### 401 Login Failed
+#### 403 Login Failed
 Your username or password was incorrect.
 No response body is provided.
 
