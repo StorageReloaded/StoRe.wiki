@@ -11,9 +11,10 @@
 ### Response
 #### 200 Success
 Your login request was successful.
+The session id always contains 8 alphanumeric characters (a-z + 0-9).
 ```json
 {
-	"session": "abcd1234" // always 8 alphanumeric characters (a-z + 0-9)
+	"session_id": "abcd1234"
 }
 ```
 
