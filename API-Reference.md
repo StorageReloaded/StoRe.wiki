@@ -36,7 +36,8 @@ Your username or password was incorrect.
 
 ## DELETE /api/auth
 > Delete a session (logging out)
-The server takes the session provided by the client in the ``X-StoRe-Session`` http header and destroy it.
+
+The server takes the session provided by the client in the ``X-StoRe-Session`` http header and destroys it.
 
 ### Response
 #### 200 Success
