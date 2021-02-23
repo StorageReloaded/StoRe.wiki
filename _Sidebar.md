@@ -11,3 +11,6 @@ Storage Reloaded
 ### [Getting Started](./Getting-Started)
 
 ### [API Reference](./API-Reference)
+
+----------------
+![GPLv3](https://www.gnu.org/graphics/gplv3-127x51.png)
