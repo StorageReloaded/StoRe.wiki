@@ -13,4 +13,4 @@ Storage Reloaded
 ### [API Reference](./API-Reference)
 
 ----------------
-![GPLv3](https://www.gnu.org/graphics/gplv3-127x51.png)
+[![GPLv3](https://www.gnu.org/graphics/gplv3-127x51.png)](https://github.com/StorageReloaded/StoRe/blob/master/LICENSE)
