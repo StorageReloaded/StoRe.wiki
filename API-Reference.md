@@ -9,7 +9,7 @@ If you don't provide a session id and try to access restricted content
 the server responds the this with an 401 (Forbidden) status code (unless stated otherwise).
 
 The server responses with the status code 400 (Bad Request)
-when the client sends unparsable data e.g. an invalid json body.
+if the client sends unparsable data e.g. an invalid json body.
 
 ## GET /api/auth
 > Create a new session
