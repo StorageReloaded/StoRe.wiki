@@ -50,7 +50,7 @@ Your now logged out.
 > Get a list of all the items
 ### Request
 #### If-Modified-Since (optional)
-To save some bandwidth you can specify this HTTP header
+To save some bandwidth you can specify this HTTP header to only send an http body when it's actually necessary.
 
 ### Response
 #### 200 Success
