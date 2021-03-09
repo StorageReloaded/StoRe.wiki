@@ -46,6 +46,24 @@ The server takes the session provided by the client in the ``X-StoRe-Session`` h
 #### 200 Success
 Your now logged out.
 
+## GET /items
+> Get a list of all the items
+### Request
+#### If-Modified-Since (optional)
+To save some bandwidth you can specify this HTTP header
+
+### Response
+#### 200 Success
+The HTTP header ``Last-Modified`` contains the date of the last modification to the item.
+
+Json array of ``Item``s
+
+#### 204 No Content
+No items are stored.
+
+#### 304 Not Modified
+No changes since the spcified date.
+
 ## Items
 ```json
 {
