@@ -14,6 +14,8 @@ the right permissions to do so or the session id is simply invalid/expired.
 The server responses with the status code 400 (Bad Request)
 if the client sends unparsable data e.g. an invalid json body.
 
+Unknown request methods result in server error code 501 (Not Implemented).
+
 ## GET /api/auth
 > Create a new session
 ### Request
