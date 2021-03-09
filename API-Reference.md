@@ -64,6 +64,33 @@ No items are stored.
 #### 304 Not Modified
 No changes since the spcified date.
 
+## GET /item/<item_id>
+> Get the specified item
+### Request
+#### If-Modified-Since (optional)
+To save some bandwidth you can specify this HTTP header to only send an http body when it's actually necessary.
+
+### Response
+#### 200 Success
+The HTTP header ``Last-Modified`` contains the date of the last modification to the item.
+
+The body contains your specified ``Item``
+
+#### 304 Not Modified
+No changes since the spcified date.
+
+#### 404 Not Found
+The specified item couldn't be found.
+
+## DELETE /item/<item_id>
+> Delete the specified item
+### Response
+#### 200 Success
+The item has been deleted.
+
+#### 404 Not Found
+The specified item couldn't be found.
+
 ## Items
 ```json
 {
