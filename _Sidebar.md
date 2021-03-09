@@ -6,7 +6,7 @@ Storage Reloaded
 ### Repositories
 * [Web](https://github.com/StorageReloaded/Web)
 * [Android](https://github.com/StorageReloaded/Android)
-* [Server](https://github.com/StorageReloaded/Android)
+* [Server](https://github.com/StorageReloaded/Server)
 
 ### [Getting Started](./Getting-Started)
 
