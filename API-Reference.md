@@ -9,7 +9,7 @@ If you don't provide a session id and try to access restricted content
 the server responds the this with an 401 (Unauthorized) status code (unless stated otherwise).
 
 Error 403 occurs (general speaking) if you try to access restricted content and don't have
-the right permissions to do so.
+the right permissions to do so or the session id is simply invalid/expired.
 
 The server responses with the status code 400 (Bad Request)
 if the client sends unparsable data e.g. an invalid json body.
