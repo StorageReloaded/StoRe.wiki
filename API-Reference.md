@@ -1,3 +1,4 @@
+# Methodes
 ## General
 It's madatory to provide the following http headers **in every request** (unless stated otherwise):
 * ``Content-Type: application/json``
@@ -93,7 +94,8 @@ The item has been deleted.
 #### 404 Not Found
 The specified item couldn't be found.
 
-## Items
+# Data types
+## Item
 ```json
 {
     "id": 36543547,
@@ -126,7 +128,10 @@ The specified item couldn't be found.
 
 ## Tags 
 ```json
-[
-    {"id": 1, "name": "test-tag", "color": 345156, "icon": 24 /* optional*/ }
-]
+{
+	"id": 1,
+	"name": "test-tag",
+	"color": 345156,
+	"icon": 24 /* optional*/
+}
 ```
