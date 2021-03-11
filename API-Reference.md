@@ -126,6 +126,14 @@ The specified item couldn't be found.
 }
 ```
 
+## Locations
+```json
+{
+	id: 65,
+	name: "Shelter"
+}
+```
+
 ## Tags 
 ```json
 {
