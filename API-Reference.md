@@ -129,8 +129,8 @@ The specified item couldn't be found.
 ## Location
 ```json
 {
-	id: 65,
-	name: "Shelter"
+	"id": 65,
+	"name": "Shelter"
 }
 ```
 
