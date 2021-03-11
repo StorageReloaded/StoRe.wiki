@@ -49,7 +49,7 @@ The server takes the session provided by the client in the ``X-StoRe-Session`` h
 #### 200 Success
 Your now logged out.
 
-## GET /items
+## GET /api/items
 > Get a list of all the items
 ### Request
 #### If-Modified-Since (optional)
@@ -67,7 +67,7 @@ No items are stored.
 #### 304 Not Modified
 No changes since the spcified date.
 
-## GET /item/<item_id>
+## GET /api/item/<item_id>
 > Get the specified item
 ### Request
 #### If-Modified-Since (optional)
@@ -85,7 +85,7 @@ No changes since the spcified date.
 #### 404 Not Found
 The specified item couldn't be found.
 
-## DELETE /item/<item_id>
+## DELETE /api/item/<item_id>
 > Delete the specified item
 ### Response
 #### 200 Success
