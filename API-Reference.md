@@ -139,7 +139,7 @@ The specified item couldn't be found.
 	"name": "TestItem",
 	"description": "TestItem please ignore",
 	"image": "http://IP/PATH/img.png",
-	"location": "Lager 1, B5",
+	"location": 65,
 	"tags": [1, 2],
 	"amount": 25,
 
