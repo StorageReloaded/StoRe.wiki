@@ -59,7 +59,7 @@ To save some bandwidth you can specify this HTTP header to only send an http bod
 #### 200 Success
 The HTTP header ``Last-Modified`` contains the date of the last modification to the item.
 
-Json array of ``Item``s
+Json array of [Item](#item)s
 
 #### 204 No Content
 No items are stored.
@@ -87,7 +87,7 @@ The specified item couldn't be found.
 
 ## PUT /api/item
 ### Request
-``Item`` datatype without ``item_id`` field.
+[Item](#item) datatype without ``item_id`` field.
 
 ### Response
 #### 201 Created
