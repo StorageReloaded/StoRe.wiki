@@ -57,7 +57,7 @@ To save some bandwidth you can specify this HTTP header to only send an http bod
 
 ### Response
 #### 200 Success
-The HTTP header ``Last-Modified`` contains the date of the last modification to the item.
+The HTTP header ``Last-Modified`` contains the date of the most recent modification to an item.
 
 Json array of [Item](#item)s
 
