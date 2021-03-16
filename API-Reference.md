@@ -86,6 +86,7 @@ No changes since the spcified date.
 The specified item couldn't be found.
 
 ## PUT /api/item
+> Create a new item
 ### Request
 [Item](#item) datatype without ``item_id`` field.
 
