@@ -85,6 +85,22 @@ No changes since the spcified date.
 #### 404 Not Found
 The specified item couldn't be found.
 
+## PUT /api/item
+### Request
+``Item`` datatype without ``item_id`` field.
+
+### Response
+#### 201 Created
+```json
+{
+	"item_id": <item_id>
+}
+```
+
+#### 404 Not Found
+The request contained invalid data.
+e.g. an unkown tag id.
+
 ## DELETE /api/item/<item_id>
 > Delete the specified item
 ### Response
