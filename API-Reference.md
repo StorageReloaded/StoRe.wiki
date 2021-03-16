@@ -30,7 +30,7 @@ Unknown request methods result in server error code 501 (Not Implemented).
 ### Response
 #### 200 Success
 Your login request was successful.
-The session id always contains 8 alphanumeric characters (a-z + 0-9).
+The session id always contains 8 lower case alphanumeric characters (a-z + 0-9).
 ```json
 {
 	"session_id": "abcd1234"
