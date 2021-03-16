@@ -77,7 +77,7 @@ To save some bandwidth you can specify this HTTP header to only send an http bod
 #### 200 Success
 The HTTP header ``Last-Modified`` contains the date of the last modification to the item.
 
-The body contains your specified ``Item``
+The body contains your specified [Item](#item).
 
 #### 304 Not Modified
 No changes since the spcified date.
