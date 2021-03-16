@@ -113,7 +113,7 @@ Otherwise the server will forcefully overwrite the item.
 
 ### Response
 #### 200 Success
-_Nothing_
+The item has been updated.
 
 #### 409 Conflict
 The item has been updated since the specified date.
