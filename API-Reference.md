@@ -102,6 +102,26 @@ The specified item couldn't be found.
 The request contained invalid data.
 e.g. an unkown tag id.
 
+## UPDATE /api/item/<item_id>
+> Update an existing item
+### Request
+[Item](#item) datatype without ``item_id`` field.
+
+#### If-Unmodified-Since (optional)
+If you wish to only update the item if it hasn't been modified.
+Otherwise the server will forcefully overwrite the item. 
+
+### Response
+#### 200 Success
+_Nothing_
+
+#### 409 Conflict
+The item has been updated since the specified date.
+
+#### 404 Not Found
+The request contained invalid data.
+e.g. an unkown tag id.
+
 ## DELETE /api/item/<item_id>
 > Delete the specified item
 ### Response
