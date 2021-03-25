@@ -4,9 +4,9 @@ Storage Reloaded
 ### [Home](./Home)
 
 ### Repositories
-* [Web](https://github.com/StorageReloaded/Web)
-* [Android](https://github.com/StorageReloaded/Android)
-* [Server](https://github.com/StorageReloaded/Server)
+* :globe_with_meridians: [Web](https://github.com/StorageReloaded/Web)
+* :iphone: [Android](https://github.com/StorageReloaded/Android)
+* :cloud: [Server](https://github.com/StorageReloaded/Server)
 
 ### [Getting Started](./Getting-Started)
 
