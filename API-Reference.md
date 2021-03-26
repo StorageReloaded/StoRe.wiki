@@ -167,7 +167,7 @@ The specified item couldn't be found.
 ```json
 {
 	"id": 43,
-	"name": "Shelf"
+	"name": "Shelter"
 }
 ```
 
@@ -175,7 +175,7 @@ The specified item couldn't be found.
 ```json
 {
 	"id": 65,
-	"name": "Shelter",
+	"name": "Shelf",
 	"database": 43
 }
 ```
