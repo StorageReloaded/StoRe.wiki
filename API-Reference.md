@@ -136,7 +136,6 @@ The specified item couldn't be found.
 ```json
 {
 	"id": 36543547,
-	"database": 43,
 	"name": "TestItem",
 	"description": "TestItem please ignore",
 	"image": "http://IP/PATH/img.png",
@@ -176,7 +175,8 @@ The specified item couldn't be found.
 ```json
 {
 	"id": 65,
-	"name": "Shelter"
+	"name": "Shelter",
+	"database": 43
 }
 ```
 
