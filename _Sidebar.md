@@ -1,3 +1,5 @@
+![StorageReloaded Banner](https://raw.githubusercontent.com/StorageReloaded/StoRe/master/banner.svg)
+
 Storage Reloaded
 ================
 
