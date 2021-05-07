@@ -5,14 +5,14 @@ Storage Reloaded
 
 ### [Home](./Home)
 
-### [Getting Started](./Getting-Started)
-
-### [API Reference](./API-Reference)
-
 ### Repositories
 * :globe_with_meridians: [Web](https://github.com/StorageReloaded/Web)
 * :iphone: [Android](https://github.com/StorageReloaded/Android)
 * :cloud: [Server](https://github.com/StorageReloaded/Server)
+
+### [Getting Started](./Getting-Started)
+
+### [API Reference](./API-Reference)
 
 ----------------
 [![GPLv3](https://www.gnu.org/graphics/gplv3-127x51.png)](https://github.com/StorageReloaded/StoRe/blob/master/LICENSE)
