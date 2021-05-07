@@ -131,6 +131,46 @@ The item has been deleted.
 #### 404 Not Found
 The specified item couldn't be found.
 
+## GET /api/tags
+> Get a list of all tags
+### Response
+#### 200 Success
+Json array of [Tag](#tag)s
+
+## PUT /api/tag
+> Create a new tag
+### Request
+[Tag](#tag) datatype without ``tag_id`` field.
+
+### Response
+#### 201 Created
+```json
+{
+	"tag_id": <tag_id>
+}
+```
+
+## UPDATE /api/tag/<item_id>
+> Update an existing tag
+### Request
+[Tag](#tag) datatype without ``tag_id`` field.
+
+### Response
+#### 200 Success
+The tag has been updated.
+
+#### 409 Conflict
+This tag name already exists.
+
+## DELETE /api/tag/<tag_id>
+> Delete the specified tag
+### Response
+#### 200 Success
+The tag has been deleted.
+
+#### 404 Not Found
+The specified tag couldn't be found.
+
 # Data types
 ## Item
 ```json
