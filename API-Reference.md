@@ -17,7 +17,7 @@ if the client sends unparsable data e.g. an invalid json body.
 
 Unknown request methods result in server error code 501 (Not Implemented).
 
-## GET /api/auth
+## GET /api/v1/auth
 > Create a new session
 ### Request
 ```json
@@ -40,7 +40,7 @@ The session id always contains 8 lower case alphanumeric characters (a-z + 0-9).
 #### 403 Login Failed
 Your username or password was incorrect.
 
-## DELETE /api/auth
+## DELETE /api/v1/auth
 > Delete a session (logging out)
 
 The server takes the session provided by the client in the ``X-StoRe-Session`` http header and destroys it.
@@ -49,7 +49,7 @@ The server takes the session provided by the client in the ``X-StoRe-Session`` h
 #### 200 Success
 Your now logged out.
 
-## GET /api/items
+## GET /api/v1/items
 > Get a list of all the items
 ### Request
 #### If-Modified-Since (optional)
@@ -67,7 +67,7 @@ No items are stored.
 #### 304 Not Modified
 No changes since the spcified date.
 
-## GET /api/item/<item_id>
+## GET /api/v1/item/<item_id>
 > Get the specified item
 ### Request
 #### If-Modified-Since (optional)
@@ -85,7 +85,7 @@ No changes since the spcified date.
 #### 404 Not Found
 The specified item couldn't be found.
 
-## PUT /api/item
+## PUT /api/v1/item
 > Create a new item
 ### Request
 [Item](#item) datatype without ``item_id`` field.
@@ -102,7 +102,7 @@ The specified item couldn't be found.
 The request contained invalid data.
 e.g. an unkown tag id.
 
-## UPDATE /api/item/<item_id>
+## UPDATE /api/v1/item/<item_id>
 > Update an existing item
 ### Request
 [Item](#item) datatype without ``item_id`` field.
@@ -122,7 +122,7 @@ The item has been updated since the specified date.
 The request contained invalid data.
 e.g. an unkown tag id.
 
-## DELETE /api/item/<item_id>
+## DELETE /api/v1/item/<item_id>
 > Delete the specified item
 ### Response
 #### 200 Success
@@ -131,13 +131,13 @@ The item has been deleted.
 #### 404 Not Found
 The specified item couldn't be found.
 
-## GET /api/tags
+## GET /api/v1/tags
 > Get a list of all tags
 ### Response
 #### 200 Success
 Json array of [Tag](#tag)s
 
-## PUT /api/tag
+## PUT /api/v1/tag
 > Create a new tag
 ### Request
 [Tag](#tag) datatype without ``tag_id`` field.
@@ -150,7 +150,7 @@ Json array of [Tag](#tag)s
 }
 ```
 
-## UPDATE /api/tag/<item_id>
+## UPDATE /api/v1/tag/<item_id>
 > Update an existing tag
 ### Request
 [Tag](#tag) datatype without ``tag_id`` field.
@@ -162,7 +162,7 @@ The tag has been updated.
 #### 409 Conflict
 This tag name already exists.
 
-## DELETE /api/tag/<tag_id>
+## DELETE /api/v1/tag/<tag_id>
 > Delete the specified tag
 ### Response
 #### 200 Success
