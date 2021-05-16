@@ -28,17 +28,10 @@ Unknown request methods result in server error code 501 (Not Implemented).
 ```
 
 ### Response
-#### 200 Success
-Your login request was successful.
-The session id always contains 8 lower case alphanumeric characters (a-z + 0-9).
-```json
-{
-	"session_id": "abcd1234"
-}
-```
-
-#### 403 Login Failed
-Your username or password was incorrect.
+| Status           | Description                                                                                                                                                                     |
+|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 200 Success      | Your login request was successful.<br>The session id always contains 8 lower case alphanumeric characters (a-z + 0-9).<br>```json<br>{<br>	"session_id": "abcd1234"<br>}<br>``` |
+| 403 Login Failed | Your username or password was incorrect.                                                                                                                                        |
 
 ## DELETE /api/v1/auth
 > Delete a session (logging out)
