@@ -39,8 +39,9 @@ Unknown request methods result in server error code 501 (Not Implemented).
 The server takes the session provided by the client in the ``X-StoRe-Session`` http header and destroys it.
 
 ### Response
-#### 200 Success
-Your now logged out.
+| Status      | Description          |
+|-------------|----------------------|
+| 200 Success | Your now logged out. |
 
 # Items
 ## GET /api/v1/items
