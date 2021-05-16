@@ -12,9 +12,9 @@ Storage Reloaded
 
 ### [Getting Started](./Getting-Started)
 
-### [API Reference](./API-Reference)
-
-### [Data Types](./Data-Types)
+### Documentation
+* [API Reference](./API-Reference)
+* [Data Types](./Data-Types)
 
 ----------------
 [![GPLv3](https://www.gnu.org/graphics/gplv3-127x51.png)](https://github.com/StorageReloaded/StoRe/blob/master/LICENSE)
