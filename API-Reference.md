@@ -30,7 +30,7 @@ Unknown request methods result in server error code 501 (Not Implemented).
 ### Response
 | Status           | Description                                                                                                                                                                     |
 |------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 200 Success      | Your login request was successful.<br>The session id always contains 8 lower case alphanumeric characters (a-z + 0-9).<br>```json<br>{<br>	"session_id": "abcd1234"<br>}<br>``` |
+| 200 Success      | Your login request was successful.<br>The session id always contains 8 lower case alphanumeric characters (a-z + 0-9).<br>```{"session_id": "abcd1234"}```                      |
 | 403 Login Failed | Your username or password was incorrect.                                                                                                                                        |
 
 ## DELETE /api/v1/auth
@@ -50,16 +50,11 @@ Your now logged out.
 To save some bandwidth you can specify this HTTP header to only send an http body when it's actually necessary.
 
 ### Response
-#### 200 Success
-The HTTP header ``Last-Modified`` contains the date of the most recent modification to an item.
-
-Json array of [Item](./Data-Types#item)s
-
-#### 204 No Content
-No items are stored.
-
-#### 304 Not Modified
-No changes since the spcified date.
+| Status           | Description                                                                                                                                     |
+|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| 200 Success      | The HTTP header ``Last-Modified`` contains the date of the most recent modification to an item.<br><br>Json array of [Item](./Data-Types#item)s |
+| 204 No Content   | No items are stored.                                                                                                                            |
+| 304 Not Modified | No changes since the specified date.                                                                                                             |
 
 ## GET /api/v1/item/<item_id>
 > Get the specified item
@@ -68,16 +63,11 @@ No changes since the spcified date.
 To save some bandwidth you can specify this HTTP header to only send an http body when it's actually necessary.
 
 ### Response
-#### 200 Success
-The HTTP header ``Last-Modified`` contains the date of the last modification to the item.
-
-The body contains your specified [Item](./Data-Types#item).
-
-#### 304 Not Modified
-No changes since the spcified date.
-
-#### 404 Not Found
-The specified item couldn't be found.
+| Status           | Description                                                                                                                                                  |
+|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 200 Success      | The HTTP header ``Last-Modified`` contains the date of the last modification to the item.<br><br>The body contains your specified [Item](./Data-Types#item). |
+| 304 Not Modified | No changes since the specified date.                                                                                                                         |
+| 404 Not Found    | The specified item couldn't be found.                                                                                                                        |
 
 ## PUT /api/v1/item
 > Create a new item
@@ -85,16 +75,10 @@ The specified item couldn't be found.
 [Item](./Data-Types#item) datatype without ``item_id`` field.
 
 ### Response
-#### 201 Created
-```json
-{
-	"item_id": <item_id>
-}
-```
-
-#### 404 Not Found
-The request contained invalid data.
-e.g. an unkown tag id.
+| Status        | Description                                                    |
+|---------------|----------------------------------------------------------------|
+| 201 Created   | ```{"item_id": <item_id>}```                                   |
+| 404 Not Found | The request contained invalid data.<br>e.g. an unknown tag id. |
 
 ## UPDATE /api/v1/item/<item_id>
 > Update an existing item
@@ -106,31 +90,28 @@ If you wish to only update the item if it hasn't been modified.
 Otherwise the server will forcefully overwrite the item. 
 
 ### Response
-#### 200 Success
-The item has been updated.
-
-#### 409 Conflict
-The item has been updated since the specified date.
-
-#### 404 Not Found
-The request contained invalid data.
-e.g. an unkown tag id.
+| Status        | Description                                                    |
+|---------------|----------------------------------------------------------------|
+| 200 Success   | The item has been updated.                                     |
+| 409 Conflict  | The item has been updated since the specified date.            |
+| 404 Not Found | The request contained invalid data.<br>e.g. an unknown tag id. |
 
 ## DELETE /api/v1/item/<item_id>
 > Delete the specified item
 ### Response
-#### 200 Success
-The item has been deleted.
-
-#### 404 Not Found
-The specified item couldn't be found.
+| Status        | Description                           |
+|---------------|---------------------------------------|
+| 200 Success   | The item has been deleted.            |
+| 404 Not Found | The specified item couldn't be found. |
 
 # Tags
 ## GET /api/v1/tags
 > Get a list of all tags
 ### Response
-#### 200 Success
-Json array of [Tag](./Data-Types#tag)s
+| Status         | Description                            |
+|----------------|----------------------------------------|
+| 200 Success    | Json array of [Tag](./Data-Types#tag)s |
+| 204 No Content | No tags are defined                    |
 
 ## PUT /api/v1/tag
 > Create a new tag
@@ -138,30 +119,26 @@ Json array of [Tag](./Data-Types#tag)s
 [Tag](./Data-Types#tag) datatype without ``tag_id`` field.
 
 ### Response
-#### 201 Created
-```json
-{
-	"tag_id": <tag_id>
-}
-```
+| Status      | Description                |
+|-------------|----------------------------|
+| 201 Created | ```{"tag_id": <tag_id>}``` |
 
-## UPDATE /api/v1/tag/<item_id>
+## UPDATE /api/v1/tag/<tag_id>
 > Update an existing tag
 ### Request
 [Tag](./Data-Types#tag) datatype without ``tag_id`` field.
 
 ### Response
-#### 200 Success
-The tag has been updated.
-
-#### 409 Conflict
-This tag name already exists.
+| Status        | Description                          |
+|---------------|--------------------------------------|
+| 200 Success   | The tag has been updated.            |
+| 404 Not Found | The specified tag couldn't be found. |
+| 409 Conflict  | This tag name already exists.        |
 
 ## DELETE /api/v1/tag/<tag_id>
 > Delete the specified tag
 ### Response
-#### 200 Success
-The tag has been deleted.
-
-#### 404 Not Found
-The specified tag couldn't be found.
+| Status        | Description                          |
+|---------------|--------------------------------------|
+| 200 Success   | The tag has been deleted.            |
+| 404 Not Found | The specified tag couldn't be found. |
