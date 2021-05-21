@@ -100,10 +100,11 @@ Otherwise the server will forcefully overwrite the item.
 ## DELETE /api/v1/item/<item_id>
 > Delete the specified item
 ### Response
-| Status        | Description                           |
-|---------------|---------------------------------------|
-| 200 Success   | The item has been deleted.            |
-| 404 Not Found | The specified item couldn't be found. |
+| Status        | Description                               |
+|---------------|-------------------------------------------|
+| 200 Success   | The item has been deleted.                |
+| 404 Not Found | The specified item couldn't be found.     |
+| 409 Conflict  | There is an item that depends on this tag |
 
 # Tags
 ## GET /api/v1/tags
