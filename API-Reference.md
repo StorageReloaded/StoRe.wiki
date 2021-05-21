@@ -55,7 +55,7 @@ To save some bandwidth you can specify this HTTP header to only send an http bod
 |------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
 | 200 Success      | The HTTP header ``Last-Modified`` contains the date of the most recent modification to an item.<br><br>Json array of [Item](./Data-Types#item)s |
 | 204 No Content   | No items are stored.                                                                                                                            |
-| 304 Not Modified | No changes since the specified date.                                                                                                             |
+| 304 Not Modified | No changes since the specified date.                                                                                                            |
 
 ## GET /api/v1/item/<item_id>
 > Get the specified item
@@ -76,10 +76,10 @@ To save some bandwidth you can specify this HTTP header to only send an http bod
 [Item](./Data-Types#item) datatype without ``item_id`` field.
 
 ### Response
-| Status        | Description                                                    |
-|---------------|----------------------------------------------------------------|
-| 201 Created   | ```{"item_id": <item_id>}```                                   |
-| 404 Not Found | The request contained invalid data.<br>e.g. an unknown tag id. |
+| Status        | Description                                                   |
+|---------------|---------------------------------------------------------------|
+| 201 Created   | ```{"item_id": <item_id>}```                                  |
+| 404 Not Found | The request contained invalid data.<br>e.g. an unknown tag id |
 
 ## UPDATE /api/v1/item/<item_id>
 > Update an existing item
@@ -91,20 +91,20 @@ If you wish to only update the item if it hasn't been modified.
 Otherwise the server will forcefully overwrite the item. 
 
 ### Response
-| Status        | Description                                                    |
-|---------------|----------------------------------------------------------------|
-| 200 Success   | The item has been updated.                                     |
-| 409 Conflict  | The item has been updated since the specified date.            |
-| 404 Not Found | The request contained invalid data.<br>e.g. an unknown tag id. |
+| Status        | Description                                                   |
+|---------------|---------------------------------------------------------------|
+| 200 Success   | The item has been updated.                                    |
+| 409 Conflict  | The item has been updated since the specified date.           |
+| 404 Not Found | The request contained invalid data.<br>e.g. an unknown tag id |
 
 ## DELETE /api/v1/item/<item_id>
 > Delete the specified item
 ### Response
-| Status        | Description                               |
-|---------------|-------------------------------------------|
-| 200 Success   | The item has been deleted.                |
-| 404 Not Found | The specified item couldn't be found.     |
-| 409 Conflict  | There is an item that depends on this tag |
+| Status        | Description                                |
+|---------------|--------------------------------------------|
+| 200 Success   | The item has been deleted.                 |
+| 404 Not Found | The specified item couldn't be found.      |
+| 409 Conflict  | There is an item that depends on this tag. |
 
 # Tags
 ## GET /api/v1/tags
@@ -113,7 +113,7 @@ Otherwise the server will forcefully overwrite the item.
 | Status         | Description                            |
 |----------------|----------------------------------------|
 | 200 Success    | Json array of [Tag](./Data-Types#tag)s |
-| 204 No Content | No tags are defined                    |
+| 204 No Content | No tags are defined.                   |
 
 ## PUT /api/v1/tag
 > Create a new tag
