@@ -41,7 +41,7 @@ The server takes the session provided by the client in the ``X-StoRe-Session`` h
 ### Response
 | Status      | Description          |
 |-------------|----------------------|
-| 200 Success | Your now logged out. |
+| 200 Success | You're now logged out. |
 
 # Items
 ## GET /api/v1/items
