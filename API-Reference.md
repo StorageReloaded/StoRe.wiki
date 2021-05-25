@@ -17,7 +17,7 @@ if the client sends unparsable data e.g. an invalid json body.
 Unknown request methods result in server error code 501 (Not Implemented).
 
 # Authentication
-## GET / POST /api/v1/auth
+## [GET | POST] /api/v1/auth
 > Create a new session
 ### Request
 ```json
