@@ -11,6 +11,7 @@ Storage Reloaded
 * :cloud: [Server](https://github.com/StorageReloaded/Server)
 
 ### [Getting Started](./Getting-Started)
+* [Setup Database](./Setup-Database)
 
 ### Documentation
 * [API Reference](./API-Reference)
